@@ -1,34 +1,36 @@
-# 📚 StudyFlow – Study Hours Tracker
+# 💰 SpendWise – Personal Expense Tracker
 
-**StudyFlow** is a personal study productivity dashboard built with React. It helps students track their daily study hours, organize learning activities by subject, monitor study targets, and visualize their progress.
+**SpendWise** is a personal expense tracking dashboard built using React. It helps users record daily expenses, organize spending by category, monitor monthly budgets, and visualize their spending patterns through interactive charts.
 
 ## 🎯 Project Objective
 
-The goal of StudyFlow is to make it easier for students to maintain consistent study habits, manage their time effectively, and track their academic progress.
+The objective of SpendWise is to provide a simple and user-friendly way to manage everyday expenses, track spending habits, and stay within a monthly budget.
 
 ## ✨ Features
 
-- **Dashboard:** View total study hours, daily targets, and study progress.
-- **Subject Tracking:** Organize study sessions by DSA, React, Operating Systems, and Mathematics.
-- **Add Study Sessions:** Record subjects, study duration, and dates.
-- **Subject Filters:** Filter study entries based on subjects.
-- **Study Target:** Set and monitor daily study-hour goals.
-- **Analytics:** Visualize study hours using interactive charts.
-- **Local Storage:** Automatically save study records in the browser.
-- **Reusable Components:** Maintain a clean and organized component structure.
+- **Dashboard:** View monthly budget, total expenses, remaining balance, and total expense entries.
+- **Add Expenses:** Record expenses with a title, amount, category, and date.
+- **Category Filters:** Filter expenses by Food, Travel, Books, and Other.
+- **Search Expenses:** Find expenses quickly by searching their titles.
+- **Delete Expenses:** Remove individual expense records.
+- **Budget Management:** Update the monthly budget directly from the dashboard.
+- **Budget Alerts:** Receive visual warnings when spending exceeds 80% of the budget or goes beyond the budget.
+- **Analytics Dashboard:** Visualize spending patterns using bar and doughnut charts.
+- **Local Storage:** Automatically persist expense records in the browser.
+- **Lazy Loading:** Load the Analytics page on demand to improve initial page loading.
 
 ## 🛠️ Tech Stack
 
-| Technology       | Purpose                 |
-| ---------------- | ----------------------- |
-| React            | Frontend development    |
-| JavaScript (JSX) | Application logic       |
-| Tailwind CSS v4  | Styling                 |
-| React Router     | Navigation              |
-| Recharts         | Data visualization      |
-| Context API      | State management        |
-| Local Storage    | Data persistence        |
-| Vite             | Development environment |
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| JavaScript (JSX) | Application logic |
+| Tailwind CSS v4 | Styling and responsive design |
+| React Router | Navigation |
+| Recharts | Data visualization |
+| Context API | Global state management |
+| Local Storage | Data persistence |
+| Vite | Development environment |
 
 ## 📁 Project Structure
 
@@ -39,9 +41,12 @@ src/
 │   ├── StatCard.jsx
 │   ├── Badge.jsx
 │   ├── Button.jsx
-│   └── EmptyState.jsx
+│   ├── EmptyState.jsx
+│   ├── ExpenseForm.jsx
+│   ├── BudgetAlert.jsx
+│   └── SearchBar.jsx
 ├── context/
-│   └── StudyContext.jsx
+│   └── ExpenseContext.jsx
 ├── pages/
 │   ├── DashboardPage.jsx
 │   ├── AnalyticsPage.jsx
@@ -62,7 +67,7 @@ git clone YOUR_REPOSITORY_URL
 ### 2. Navigate into the project
 
 ```bash
-cd studyflow
+cd spendwise
 ```
 
 ### 3. Install dependencies
@@ -77,28 +82,31 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed in your terminal to access StudyFlow.
+Open the local URL displayed in your terminal to access SpendWise.
 
 ## 📊 Learning Outcomes
 
-Through this project, I aim to gain practical experience with:
+Building SpendWise provided practical experience with:
 
 - React functional components and hooks.
-- Context API for global state management.
+- Context API for managing shared application state.
 - Reusable component architecture.
-- React Router and lazy loading.
+- React Router for multi-page navigation.
+- Lazy loading with React Suspense.
 - Data visualization using Recharts.
-- Tailwind CSS for responsive UI development.
-- Browser Local Storage for data persistence.
+- Tailwind CSS for responsive interfaces.
+- Local Storage for browser-based data persistence.
+- Filtering and searching data in React.
 
 ## 🔮 Future Improvements
 
-- Weekly and monthly study reports.
-- Subject-wise study goals.
-- Study streak tracking.
-- Pomodoro timer integration.
-- Exportable study reports.
+- Monthly and weekly expense reports.
+- Expense editing functionality.
+- Custom expense categories.
+- Downloadable expense reports.
+- Persistent monthly budget settings.
+- Improved analytics and spending comparisons.
 
 ---
 
-**StudyFlow – Track your time. Build consistency. Make progress.**
+**SpendWise – Track your expenses. Manage your budget. Spend smarter.**
